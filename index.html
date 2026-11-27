@@ -1,0 +1,1078 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品传媒卡一卡二传媒_精品短视频厂牌与创作者扶持_卡一卡二内容矩阵</title>
+<meta name="description" content="精品传媒卡一卡二传媒聚焦短视频厂牌运营与创作者扶持，提供卡一卡二内容矩阵、精品短剧片单、创作者签约规则、更新动态与社区评论，适合品牌方与内容创作者参考。">
+<meta name="keywords" content="精品短视频厂牌,卡一卡二内容矩阵,短视频创作者扶持,精品短剧片单,传媒厂牌签约规则">
+<style>
+:root{
+  --ink:#15161a;
+  --ink-2:#3a3d46;
+  --muted:#6b6f7a;
+  --line:#e3e2e0;
+  --bg:#f6f4f1;
+  --panel:#ffffff;
+  --brand:#b3122e;
+  --brand-dark:#84101f;
+  --brand-soft:#fbe9ec;
+  --gold:#c99a3c;
+  --gold-soft:#fbf1dd;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(21,22,26,.05),0 8px 24px rgba(21,22,26,.055);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);
+  font-size:15.5px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ---------- 吸顶公告条 + 页头 ---------- */
+.top-sticky{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 60%,#a5122b);
+  color:#fff;font-size:13px;letter-spacing:.2px;
+}
+.notice-inner{
+  max-width:1340px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:#ffd9a0;flex:0 0 auto;box-shadow:0 0 0 3px rgba(255,217,160,.25)}
+.notice b{font-weight:700;color:#ffe6b8}
+.notice a{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.notice a:hover{color:#ffe6b8}
+
+.site-head{
+  background:rgba(255,255,255,.96);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1340px;margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{
+  width:42px;height:42px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(145deg,var(--brand),#6d0c18);
+  display:grid;place-items:center;box-shadow:0 4px 14px rgba(179,18,46,.28);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-text strong{font-size:16px;letter-spacing:.5px}
+.brand-text span{font-size:11px;color:var(--muted);letter-spacing:1.6px}
+.head-nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:6px;flex:1 1 auto}
+.head-nav a{
+  font-size:13.5px;color:var(--ink-2);padding:6px 10px;border-radius:999px;
+  transition:.18s;white-space:nowrap;
+}
+.head-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-wrap{position:relative}
+.search-wrap input{
+  width:186px;padding:8px 12px 8px 32px;font-size:13px;font-family:inherit;
+  border:1px solid var(--line);border-radius:999px;background:#faf9f7;color:var(--ink);
+  transition:.18s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(179,18,46,.1);width:210px}
+.search-wrap svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.5}
+.btn-cta{
+  display:inline-flex;align-items:center;gap:6px;background:var(--brand);color:#fff;
+  padding:8px 16px;border-radius:999px;font-size:13.5px;font-weight:600;border:0;cursor:pointer;
+  transition:.18s;white-space:nowrap;
+}
+.btn-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.search-empty{
+  display:none;font-size:12.5px;color:var(--muted);padding:8px 4px;
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(179,18,46,.16),transparent 65%),
+    radial-gradient(700px 320px at 8% 105%,rgba(201,154,60,.18),transparent 62%),
+    linear-gradient(180deg,#fffdfb,#f5f1ec);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1340px;margin:0 auto;padding:52px 20px 46px;
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;
+  color:var(--brand-dark);background:var(--brand-soft);border:1px solid #f2ccd4;
+  padding:5px 12px;border-radius:999px;font-weight:600;margin-bottom:18px;
+}
+.hero h1{
+  font-size:clamp(30px,4.4vw,50px);letter-spacing:1px;line-height:1.16;margin-bottom:18px;
+}
+.hero h1 em{
+  font-style:normal;display:inline-block;position:relative;color:var(--brand-dark);
+}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:4px;height:10px;
+  background:linear-gradient(90deg,rgba(201,154,60,.42),rgba(201,154,60,.06));z-index:-1;border-radius:3px;
+}
+.hero-desc{font-size:15.5px;color:var(--ink-2);max-width:560px;margin-bottom:24px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.btn-ghost{
+  display:inline-flex;align-items:center;gap:6px;padding:9px 18px;border-radius:999px;
+  border:1px solid #d8d4ce;background:#fff;font-size:13.5px;font-weight:600;color:var(--ink);
+  transition:.18s;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats b{font-size:23px;letter-spacing:.5px;color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.hero-stats span{font-size:12px;color:var(--muted);letter-spacing:.6px}
+
+/* 首屏视觉：原创 CSS 卡片矩阵 */
+.hero-visual{position:relative;min-height:340px}
+.hv-stage{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:16px;box-shadow:var(--shadow);
+}
+.hv-bar{display:flex;align-items:center;gap:7px;margin-bottom:12px}
+.hv-bar i{width:9px;height:9px;border-radius:50%;background:#e6e2dc}
+.hv-bar i:nth-child(1){background:#e05c5c}
+.hv-bar i:nth-child(2){background:#e6b34a}
+.hv-bar i:nth-child(3){background:#5fb37c}
+.hv-bar span{margin-left:auto;font-size:11px;color:var(--muted);letter-spacing:1px}
+.hv-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hv-card{
+  border-radius:12px;padding:12px;background:#faf8f5;border:1px solid #eeebe6;
+  display:flex;flex-direction:column;gap:6px;
+}
+.hv-card.hi{background:linear-gradient(150deg,#fff,var(--brand-soft));border-color:#f2ccd4}
+.hv-thumb{
+  height:56px;border-radius:8px;position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#2b2e38,#4a4f5e);
+}
+.hv-thumb::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.09) 0 8px,transparent 8px 20px);
+}
+.hv-card.hi .hv-thumb{background:linear-gradient(120deg,var(--brand),#7d0f1e)}
+.hv-card b{font-size:12.5px;letter-spacing:.3px}
+.hv-card small{font-size:10.5px;color:var(--muted);letter-spacing:.4px}
+.hv-badge{
+  position:absolute;right:-14px;bottom:-16px;background:var(--ink);color:#fff;
+  border-radius:14px;padding:12px 16px;box-shadow:0 12px 30px rgba(21,22,26,.22);
+  display:flex;flex-direction:column;gap:2px;min-width:132px;
+}
+.hv-badge b{font-size:17px;color:#ffd9a0}
+.hv-badge span{font-size:10.5px;letter-spacing:1px;opacity:.8}
+
+/* ---------- 布局 ---------- */
+.shell{
+  max-width:1340px;margin:0 auto;padding:34px 20px 0;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 260px;gap:26px;align-items:start;
+}
+/* 频道索引 */
+.chan{
+  position:sticky;top:calc(var(--sticky-h) + 16px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;box-shadow:var(--shadow);
+}
+.chan h2{
+  font-size:11.5px;letter-spacing:2px;color:var(--muted);font-weight:700;
+  padding:2px 8px 10px;border-bottom:1px dashed var(--line);margin-bottom:8px;
+}
+.chan a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  font-size:13.5px;padding:7px 9px;border-radius:8px;color:var(--ink-2);transition:.16s;
+}
+.chan a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chan a span{font-size:10.5px;color:#a9a5a0;letter-spacing:.4px}
+.chan a:hover span{color:var(--brand)}
+
+/* 主内容 */
+main{min-width:0;display:flex;flex-direction:column;gap:26px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);scroll-margin-top:calc(var(--sticky-h) + 14px);
+}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head h2{font-size:20px;letter-spacing:.4px;display:flex;align-items:center;gap:9px}
+.sec-head h2::before{
+  content:"";width:4px;height:18px;border-radius:2px;background:linear-gradient(180deg,var(--brand),var(--gold));
+}
+.sec-head .more{font-size:12.5px;color:var(--brand-dark);font-weight:600;white-space:nowrap}
+.sec-head .more:hover{text-decoration:underline}
+.sec-sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.body-text{font-size:14.8px;color:var(--ink-2);line-height:1.9}
+.body-text p+p{margin-top:12px}
+
+/* 精选卡片 */
+.pick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pick{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;transition:.2s;
+}
+.pick:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(21,22,26,.1);border-color:#e0d5d0}
+.pick img{width:100%;height:132px;object-fit:cover;background:#eee}
+.pick-body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.pick-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:5px;letter-spacing:.3px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+.tag.gold{background:var(--gold-soft);color:#8a6413}
+.tag.ink{background:#eef0f4;color:#4b505c}
+.pick h3{font-size:14.5px;letter-spacing:.2px}
+.pick .note{font-size:12.8px;color:var(--muted);line-height:1.7;flex:1}
+.pick .meta{
+  display:flex;justify-content:space-between;font-size:11.5px;color:#9a9691;
+  border-top:1px dashed var(--line);padding-top:8px;letter-spacing:.3px;
+}
+.pick .meta b{color:var(--brand-dark);font-variant-numeric:tabular-nums}
+
+/* 动态列表 */
+.feed li{
+  display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+}
+.feed li:last-child{border-bottom:0;padding-bottom:0}
+.feed .time{
+  flex:0 0 78px;font-size:11.5px;color:var(--muted);letter-spacing:.3px;
+  font-variant-numeric:tabular-nums;padding-top:2px;
+}
+.feed .txt{min-width:0}
+.feed .txt b{font-size:14px;display:block;margin-bottom:2px}
+.feed .txt b a:hover{color:var(--brand-dark);text-decoration:underline}
+.feed .txt span{font-size:12.8px;color:var(--muted);line-height:1.65}
+.feed .pill{
+  font-size:10.5px;background:#eef0f4;color:#4b505c;padding:1px 7px;border-radius:4px;
+  margin-left:6px;letter-spacing:.3px;vertical-align:1px;
+}
+.feed .pill.new{background:var(--brand);color:#fff}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat{
+  display:flex;flex-direction:column;gap:4px;padding:14px 13px;border-radius:10px;
+  border:1px solid var(--line);background:#fdfcfa;transition:.18s;
+}
+.cat:hover{background:var(--brand-soft);border-color:#f0c8d0;transform:translateY(-2px)}
+.cat b{font-size:14px;letter-spacing:.3px}
+.cat span{font-size:11.5px;color:var(--muted);letter-spacing:.2px}
+.cat i{
+  font-style:normal;font-size:10.5px;color:var(--brand-dark);font-weight:700;
+  margin-top:3px;letter-spacing:.3px;
+}
+
+/* 深度解析 */
+.article h3{
+  font-size:16.5px;margin:22px 0 8px;padding-left:11px;border-left:3px solid var(--gold);
+  letter-spacing:.3px;
+}
+.article h3:first-of-type{margin-top:14px}
+.article p{font-size:14.8px;color:var(--ink-2);line-height:1.92;margin-bottom:10px}
+.article ul{margin:8px 0 12px;display:flex;flex-direction:column;gap:7px}
+.article ul li{
+  font-size:14.2px;color:var(--ink-2);padding-left:18px;position:relative;line-height:1.8;
+}
+.article ul li::before{
+  content:"";position:absolute;left:2px;top:11px;width:6px;height:6px;border-radius:2px;
+  background:var(--brand);transform:rotate(45deg);
+}
+.article .quote{
+  background:linear-gradient(120deg,#fdfaf6,#fbf1dd);border-left:3px solid var(--gold);
+  padding:13px 16px;border-radius:0 10px 10px 0;font-size:13.8px;color:#6b5628;margin:14px 0;
+}
+
+/* 体验指南步骤 */
+.steps{display:flex;flex-direction:column;gap:12px;counter-reset:s}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:13px;align-items:start;
+  padding:14px;border:1px solid var(--line);border-radius:10px;background:#fdfcfa;
+}
+.step .num{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(150deg,var(--brand),#8b1120);color:#fff;font-weight:700;
+  font-size:15px;font-variant-numeric:tabular-nums;
+}
+.step b{font-size:14.5px;display:block;margin-bottom:3px}
+.step p{font-size:13.4px;color:var(--muted);line-height:1.72}
+
+/* FAQ */
+.faq details{
+  border:1px solid var(--line);border-radius:10px;background:#fdfcfa;margin-bottom:9px;
+  overflow:hidden;
+}
+.faq details[open]{background:#fff;border-color:#efd6dc;box-shadow:0 4px 14px rgba(179,18,46,.06)}
+.faq summary{
+  cursor:pointer;padding:13px 15px;font-size:14.2px;font-weight:600;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:18px;color:var(--brand);font-weight:400;line-height:1;flex:0 0 auto;
+  transition:.2s;
+}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{padding:0 15px 14px;font-size:13.6px;color:var(--ink-2);line-height:1.82}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  border:1px solid var(--line);border-radius:10px;padding:13px;background:#fdfcfa;
+  display:flex;flex-direction:column;gap:7px;
+}
+.cmt-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  font-size:12px;color:#fff;font-weight:700;letter-spacing:.5px;
+}
+.cmt-top b{font-size:12.8px;letter-spacing:.2px}
+.cmt-top span{font-size:11px;color:#a9a5a0;margin-left:auto;white-space:nowrap}
+.cmt p{font-size:13.2px;color:var(--ink-2);line-height:1.75}
+.cmt .likes{font-size:11.5px;color:var(--muted);letter-spacing:.3px}
+
+/* 资讯 */
+.news li{
+  display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:13px 0;
+  border-bottom:1px dashed var(--line);
+}
+.news li:last-child{border-bottom:0;padding-bottom:0}
+.news .d{
+  font-size:11.5px;color:var(--brand-dark);font-weight:700;letter-spacing:.4px;
+  font-variant-numeric:tabular-nums;padding-top:2px;
+}
+.news b{font-size:14px;display:block;margin-bottom:3px}
+.news b a:hover{color:var(--brand-dark);text-decoration:underline}
+.news p{font-size:12.9px;color:var(--muted);line-height:1.7}
+
+/* 相关推荐标签 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#fdfcfa;color:var(--ink-2);transition:.16s;
+}
+.rel-tags a:hover{background:var(--brand-soft);border-color:#f0c8d0;color:var(--brand-dark)}
+
+/* 榜单 */
+.rank li{
+  display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:11px;align-items:center;
+  padding:10px 0;border-bottom:1px dashed var(--line);
+}
+.rank li:last-child{border-bottom:0}
+.rank .no{
+  font-size:13px;font-weight:800;color:#b8b3ac;font-variant-numeric:tabular-nums;
+  text-align:center;
+}
+.rank li:nth-child(1) .no{color:var(--brand)}
+.rank li:nth-child(2) .no{color:#c9762a}
+.rank li:nth-child(3) .no{color:#b08d3c}
+.rank b{font-size:13.8px;display:block}
+.rank small{font-size:11.5px;color:var(--muted)}
+.rank .score{
+  font-size:12.5px;font-weight:700;color:var(--brand-dark);font-variant-numeric:tabular-nums;
+  background:var(--brand-soft);padding:2px 8px;border-radius:6px;
+}
+
+/* 侧栏 */
+aside{min-width:0;display:flex;flex-direction:column;gap:20px}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 15px;box-shadow:var(--shadow);scroll-margin-top:calc(var(--sticky-h) + 14px);
+}
+.side-card h2{
+  font-size:13.5px;letter-spacing:.6px;margin-bottom:11px;padding-bottom:9px;
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:7px;
+}
+.side-card h2::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--brand)}
+.hot-list li{display:flex;gap:9px;padding:8px 0;align-items:flex-start;border-bottom:1px dashed #f0eeeb}
+.hot-list li:last-child{border-bottom:0;padding-bottom:0}
+.hot-list .idx{
+  font-size:11.5px;font-weight:800;width:18px;flex:0 0 auto;color:#bcb7b0;
+  font-variant-numeric:tabular-nums;padding-top:1px;
+}
+.hot-list li:nth-child(1) .idx,.hot-list li:nth-child(2) .idx,.hot-list li:nth-child(3) .idx{color:var(--brand)}
+.hot-list .h{min-width:0}
+.hot-list b{font-size:13px;display:block;line-height:1.5}
+.hot-list b a:hover{color:var(--brand-dark)}
+.hot-list span{font-size:11px;color:var(--muted);letter-spacing:.2px}
+.timeline{position:relative;padding-left:16px}
+.timeline::before{
+  content:"";position:absolute;left:4px;top:5px;bottom:5px;width:1px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 13px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-15px;top:6px;width:7px;height:7px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline b{font-size:12.8px;display:block}
+.timeline span{font-size:11px;color:var(--muted);letter-spacing:.3px}
+.side-note{font-size:12.2px;color:var(--muted);line-height:1.8}
+.side-note b{color:var(--ink-2)}
+.creator-quote{
+  background:linear-gradient(150deg,#2b2e38,#43485a);color:#fff;border-radius:10px;
+  padding:15px;font-size:13px;line-height:1.8;
+}
+.creator-quote b{display:block;font-size:12px;color:#ffd9a0;margin-top:10px;letter-spacing:.5px}
+.creator-quote i{font-style:normal;opacity:.72;font-size:11px;display:block}
+
+/* 页尾 */
+.site-foot{
+  margin-top:44px;background:#1b1c21;color:#b9bcc6;font-size:13px;
+}
+.foot-inner{max-width:1340px;margin:0 auto;padding:38px 20px 22px}
+.foot-top{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:30px;margin-bottom:28px}
+.foot-brand strong{font-size:16px;color:#fff;letter-spacing:.6px;display:block;margin-bottom:8px}
+.foot-brand p{font-size:12.5px;line-height:1.8;color:#8f939e;max-width:280px}
+.foot-col h3{font-size:12.5px;color:#fff;letter-spacing:1px;margin-bottom:10px}
+.foot-col a{display:block;font-size:12.5px;color:#9296a1;padding:4px 0;transition:.16s}
+.foot-col a:hover{color:#ffd9a0}
+.foot-bottom{
+  border-top:1px solid #2c2e35;padding-top:16px;display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;font-size:11.8px;color:#757984;line-height:1.8;
+}
+.foot-bottom a{color:#9296a1}
+.foot-bottom a:hover{color:#ffd9a0}
+
+@media (max-width:1100px){
+  .shell{grid-template-columns:170px minmax(0,1fr);}
+  aside{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap}
+  aside .side-card{flex:1 1 260px}
+  .pick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px}
+  .hero-visual{min-height:0;max-width:460px}
+  .head-nav{display:none}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .chan{position:static;display:flex;flex-wrap:wrap;gap:2px;padding:10px}
+  .chan h2{width:100%;border-bottom:0;margin-bottom:2px;padding-bottom:4px}
+  .chan a{padding:6px 10px;background:#faf8f5;font-size:12.8px}
+  .chan a span{display:none}
+  aside{flex-direction:column}
+}
+@media (max-width:740px){
+  body{font-size:15px}
+  .head-inner{padding:9px 14px;gap:10px}
+  .search-wrap input{width:130px;padding-left:29px}
+  .search-wrap input:focus{width:150px}
+  .btn-cta{padding:7px 13px;font-size:12.5px}
+  .hero-inner{padding:36px 14px 34px}
+  .shell{padding:22px 14px 0;gap:20px}
+  .card{padding:17px 15px}
+  main{gap:18px}
+  .pick-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cmt-grid{grid-template-columns:1fr}
+  .news li{grid-template-columns:1fr;gap:4px}
+  .feed li{flex-direction:column;gap:4px}
+  .feed .time{flex:none}
+  .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+  .foot-brand{grid-column:1 / -1}
+  .hv-badge{right:6px;bottom:-12px}
+  .notice-inner{font-size:12px;padding:6px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="top-sticky">
+  <div class="notice">
+    <div class="notice-inner">
+      <i class="dot" aria-hidden="true"></i>
+      <span>11 月 25 日更新：<b>卡一卡二内容矩阵</b>新增 9 部精品短剧，创作者签约通道同步开放第 4 期</span>
+      <a href="/#feed">查看动态</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="/#top" aria-label="精品传媒卡一卡二传媒 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="2.5" y="5" width="13" height="14" rx="2.5" stroke="#fff" stroke-width="1.7"/>
+            <path d="M15.5 10.2 21 7.2v9.6l-5.5-3z" stroke="#ffd9a0" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="9" cy="12" r="2.2" fill="#ffd9a0"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>精品传媒卡一卡二传媒</strong>
+          <span>KAYIKA MEDIA</span>
+        </span>
+      </a>
+
+      <nav class="head-nav" aria-label="主题导航">
+        <a href="/#overview">厂牌概览</a>
+        <a href="/#picks">精品片单</a>
+        <a href="/#feed">更新动态</a>
+        <a href="/#cats">分类入口</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#rank">热榜</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-wrap">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <circle cx="7" cy="7" r="4.6" stroke="#6b6f7a" stroke-width="1.6"/>
+            <path d="m10.6 10.6 3.2 3.2" stroke="#6b6f7a" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          <label for="site-search" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">站内查找条目</label>
+          <input id="site-search" type="search" placeholder="查找条目 / 类型" autocomplete="off">
+        </div>
+        <a class="btn-cta" href="/#join">创作者报名</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow">短视频厂牌 · 内容矩阵 · 创作者扶持</span>
+      <h1>精品传媒卡一卡二传媒</h1>
+      <p class="hero-desc">以「卡一卡二」双厂牌并行的方式运营短剧、纪实短片与垂类专栏，签约创作者 214 位，累计上线 1260 条可消费内容。本页汇总当前可看片单、签约规则、更新节奏与社区讨论。</p>
+      <div class="hero-actions">
+        <a class="btn-cta" href="/#picks">进入精品片单</a>
+        <a class="btn-ghost" href="/#join">查看签约规则</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1260</b><span>在架内容条目</span></div>
+        <div><b>214</b><span>签约创作者</span></div>
+        <div><b>9</b><span>本月新增短剧</span></div>
+        <div><b>4.7</b><span>社区平均评分</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hv-stage">
+        <div class="hv-bar"><i></i><i></i><i></i><span>卡一卡二 · 内容看板</span></div>
+        <div class="hv-grid">
+          <div class="hv-card hi">
+            <div class="hv-thumb"></div>
+            <b>《夜行便利店》</b>
+            <small>卡一厂牌 · 悬疑短剧</small>
+          </div>
+          <div class="hv-card">
+            <div class="hv-thumb"></div>
+            <b>《县城十二时辰》</b>
+            <small>卡二厂牌 · 纪实</small>
+          </div>
+          <div class="hv-card">
+            <div class="hv-thumb"></div>
+            <b>《她的一百种职业》</b>
+            <small>卡二厂牌 · 人物</small>
+          </div>
+          <div class="hv-card hi">
+            <div class="hv-thumb"></div>
+            <b>《回声档案》</b>
+            <small>卡一厂牌 · 科幻</small>
+          </div>
+        </div>
+      </div>
+      <div class="hv-badge">
+        <b>今日 12 条</b>
+        <span>内容上新</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+
+  <!-- 左：频道索引 -->
+  <nav class="chan" id="channels" aria-label="频道索引">
+    <h2>频道索引</h2>
+    <a href="/#overview">厂牌概览 <span>01</span></a>
+    <a href="/#picks">精品片单 <span>02</span></a>
+    <a href="/#feed">更新动态 <span>03</span></a>
+    <a href="/#cats">分类入口 <span>04</span></a>
+    <a href="/#deep">深度解析 <span>05</span></a>
+    <a href="/#guide">观看路径 <span>06</span></a>
+    <a href="/#faq">常见问题 <span>07</span></a>
+    <a href="/#comments">社区评论 <span>08</span></a>
+    <a href="/#news">相关资讯 <span>09</span></a>
+    <a href="/#related">延伸方向 <span>10</span></a>
+    <a href="/#rank">热度榜单 <span>11</span></a>
+    <a href="/#join">创作者通道 <span>12</span></a>
+  </nav>
+
+  <main>
+
+    <!-- 01 概览 -->
+    <section class="card" id="overview">
+      <div class="sec-head"><h2>精品传媒卡一卡二传媒 的厂牌构成</h2></div>
+      <div class="body-text">
+        <p>精品传媒卡一卡二传媒采用双厂牌并行的内容结构：卡一厂牌主打叙事型内容，覆盖悬疑短剧、科幻单元剧与都市情感三条主线；卡二厂牌主打纪实与人物，包含县城纪实、职业观察、非遗手作与青年生活四个方向。两个厂牌共用一个发行与结算后台，创作者可在同一账号下同时投递两类选题。</p>
+        <p>叙事线目前是内容供给最密集的部分。悬疑短剧以 8 至 12 集的竖屏结构为主，单集 6 到 9 分钟，采用「前 40 秒抛钩子、第 3 集反转、末集回收」的固定节奏；科幻单元剧走单集独立成篇的路线，每集 15 分钟左右，更适合在通勤或睡前整段看完。纪实线则相反，县城纪实与职业观察多为 20 分钟以上的横屏长片，需要连续注意力，通常安排在周末观看体验更好。</p>
+        <p>值得关注的具体方向有四个：一是卡一厂牌在 11 月上线的「城市夜行」系列，把便利店、末班地铁、24 小时洗衣房作为固定场景；二是卡二厂牌的「县城十二时辰」第二季，拍摄地从河北扩展到贵州与福建；三是职业观察栏目新增的宠物殡葬师、古籍修复师两集；四是非遗手作线正在连载的龙泉青瓷烧制全流程。这四类内容分别对应悬疑、纪实、人物与工艺四种消费动机，选择时按自己想要的观看状态来定即可。</p>
+      </div>
+    </section>
+
+    <!-- 02 精选片单 -->
+    <section class="card" id="picks">
+      <div class="sec-head">
+        <h2>本周精品片单</h2>
+        <a class="more" href="/#rank">按热度查看 →</a>
+      </div>
+      <p class="sec-sub">9 部在架条目，覆盖悬疑短剧、纪实长片与人物专栏，均可整季观看。</p>
+      <div class="pick-grid">
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kayi-yexing03/400/300" width="400" height="300" loading="lazy" alt="夜行便利店悬疑短剧封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡一厂牌</span><span class="tag gold">悬疑短剧</span></div>
+            <h3>夜行便利店</h3>
+            <p class="note">全 10 集，每集 8 分钟。以一间 24 小时便利店为固定舞台，凌晨两点后的每位顾客都带一个待解的问题，第 6 集起揭示店员身份。</p>
+            <div class="meta"><span>更新至第 10 集</span><b>9.1 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kayi-huisheng07/400/300" width="400" height="300" loading="lazy" alt="回声档案科幻单元剧封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡一厂牌</span><span class="tag gold">科幻单元</span></div>
+            <h3>回声档案</h3>
+            <p class="note">单集独立成篇，每集 15 分钟。设定是「声音可以被存档回放」，六集分别讲失踪、误会、遗言、谎言、记忆与告别，适合跳着看。</p>
+            <div class="meta"><span>全 6 集完结</span><b>8.8 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kaer-xiancheng11/400/300" width="400" height="300" loading="lazy" alt="县城十二时辰纪实片封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡二厂牌</span><span class="tag ink">纪实长片</span></div>
+            <h3>县城十二时辰</h3>
+            <p class="note">第二季共 8 集，单集 26 分钟。按子丑寅卯的时间顺序记录一座县城的一天，本季拍摄地扩展至贵州榕江与福建霞浦。</p>
+            <div class="meta"><span>更新至第 5 集</span><b>9.3 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kaer-zhiye22/400/300" width="400" height="300" loading="lazy" alt="她的一百种职业人物专栏封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡二厂牌</span><span class="tag ink">人物专栏</span></div>
+            <h3>她的一百种职业</h3>
+            <p class="note">每集跟拍一位女性工作者的一整天，已完成宠物殡葬师、古籍修复师、隧道监测员、远洋船医四集，镜头克制、极少旁白。</p>
+            <div class="meta"><span>更新至第 4 集</span><b>9.0 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kayi-qingci05/400/300" width="400" height="300" loading="lazy" alt="龙泉青瓷手作纪录封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡二厂牌</span><span class="tag gold">非遗手作</span></div>
+            <h3>龙泉青瓷：一次开窑</h3>
+            <p class="note">全 3 集，完整记录拉坯、素烧、施釉到 1300 度开窑的全流程，第 2 集有失败窑的完整记录，是本季口碑最高的一支。</p>
+            <div class="meta"><span>全 3 集完结</span><b>9.4 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kayi-zaoban14/400/300" width="400" height="300" loading="lazy" alt="末班地铁都市情感短剧封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡一厂牌</span><span class="tag">都市情感</span></div>
+            <h3>末班地铁</h3>
+            <p class="note">全 12 集，每集 7 分钟。三组人物在同一节车厢里交错出现，采用倒序剪辑，第 1 集和最后一集共用同一段对白。</p>
+            <div class="meta"><span>全 12 集完结</span><b>8.5 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kaer-shoushi18/400/300" width="400" height="300" loading="lazy" alt="手作学徒日记系列封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡二厂牌</span><span class="tag ink">系列短片</span></div>
+            <h3>手作学徒日记</h3>
+            <p class="note">每集 12 分钟，跟拍四位零基础学徒进入木工、银饰、皮具、装帧四个工坊的头三十天，重点记录失败而不是成品。</p>
+            <div class="meta"><span>更新至第 7 集</span><b>8.7 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kayi-hongzha09/400/300" width="400" height="300" loading="lazy" alt="红闸口悬疑短剧封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡一厂牌</span><span class="tag gold">悬疑短剧</span></div>
+            <h3>红闸口</h3>
+            <p class="note">全 8 集，单集 9 分钟。老工业区改造背景下的失踪案，采用双时间线，第 4 集有一段接近 3 分钟的无对白长镜头。</p>
+            <div class="meta"><span>更新至第 6 集</span><b>8.9 分</b></div>
+          </div>
+        </article>
+
+        <article class="pick">
+          <img src="https://picsum.photos/seed/kaer-yuanhai27/400/300" width="400" height="300" loading="lazy" alt="远洋船医人物观察封面">
+          <div class="pick-body">
+            <div class="pick-top"><span class="tag">卡二厂牌</span><span class="tag ink">职业观察</span></div>
+            <h3>远洋船医的 47 天</h3>
+            <p class="note">单集 32 分钟长片。随船记录一位船医在 47 天航程中的日常工作，含一次夜间急救的完整处置过程，信息密度很高。</p>
+            <div class="meta"><span>单片上线</span><b>9.2 分</b></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 03 更新动态 -->
+    <section class="card" id="feed">
+      <div class="sec-head"><h2>更新与热播动态</h2><span class="more">11 月 25 日 09:30 刷新</span></div>
+      <ul class="feed">
+        <li><span class="time">今天 09:20</span><span class="txt"><b><a href="/#picks">县城十二时辰 第二季 第 5 集「申时·渡口」上线</a><span class="pill new">新集</span></b><span>本集记录霞浦一个即将搬迁的渡口，最后 8 分钟是船工与乘客的临别对话。</span></span></li>
+        <li><span class="time">今天 08:45</span><span class="txt"><b><a href="/#picks">夜行便利店 全集解锁</a><span class="pill new">完结</span></b><span>第 10 集回收了前九集的全部伏笔，店员身份揭晓，未留续集口子。</span></span></li>
+        <li><span class="time">昨天 21:10</span><span class="txt"><b><a href="/#join">创作者签约通道第 4 期开放</a></b><span>本期新增纪实方向名额 20 个，投递截止 12 月 8 日，需附带一支 5 分钟以上样片。</span></span></li>
+        <li><span class="time">昨天 18:30</span><span class="txt"><b><a href="/#picks">红闸口 第 6 集上线</a></b><span>双时间线在此集交汇，第 4 集的无对白长镜头被剪成 45 秒短版同步发布。</span></span></li>
+        <li><span class="time">11 月 23 日</span><span class="txt"><b><a href="/#picks">龙泉青瓷：一次开窑 第 3 集上线</a><span class="pill">口碑</span></b><span>记录一次失败窑的完整复盘，社区在讨论区补充了釉料配比的实测数据。</span></span></li>
+        <li><span class="time">11 月 22 日</span><span class="txt"><b><a href="/#news">卡二厂牌公布 2027 年春季纪实选题方向</a></b><span>四个方向：海岛小学、铁路养护、夜间菜市、山区邮路，面向签约创作者征集。</span></span></li>
+        <li><span class="time">11 月 20 日</span><span class="txt"><b><a href="/#picks">她的一百种职业 第 4 集「远洋船医」上线</a></b><span>含一次夜间急救的完整处置过程，是本季信息密度最高的一集。</span></span></li>
+        <li><span class="time">11 月 18 日</span><span class="txt"><b><a href="/#picks">手作学徒日记 第 7 集「装帧工坊」上线</a></b><span>学徒在第三十天完成第一本线装书，全程未使用任何电动工具。</span></span></li>
+        <li><span class="time">11 月 15 日</span><span class="txt"><b><a href="/#news">短剧分账规则调整：完播权重上调</a><span class="pill">规则</span></b><span>完播率权重由 30% 提至 40%，前 40 秒跳出率纳入考核，12 月起执行。</span></span></li>
+        <li><span class="time">11 月 12 日</span><span class="txt"><b><a href="/#picks">回声档案 全 6 集完结</a></b><span>单元剧形态收官，制作方表示暂不续订，六集已打包为一个可连续观看的合集。</span></span></li>
+        <li><span class="time">11 月 8 日</span><span class="txt"><b><a href="/#picks">末班地铁 上线全集</a></b><span>三组人物交错叙事，倒序剪辑，建议从第 1 集顺序看到第 12 集。</span></span></li>
+        <li><span class="time">11 月 3 日</span><span class="txt"><b><a href="/#news">「城市夜行」系列公布第二批场景</a></b><span>新增 24 小时洗衣房、通宵自习室、批发市场凌晨档三个固定场景。</span></span></li>
+      </ul>
+    </section>
+
+    <!-- 04 分类入口 -->
+    <section class="card" id="cats">
+      <div class="sec-head"><h2>按类型进入</h2><span class="more">8 个分类</span></div>
+      <p class="sec-sub">分类对应实际内容标签，点击进入该类型的在架条目列表。</p>
+      <div class="cat-grid">
+        <a class="cat" href="/#picks"><b>悬疑短剧</b><span>竖屏 8—12 集 · 强反转</span><i>24 部在架</i></a>
+        <a class="cat" href="/#picks"><b>科幻单元</b><span>单集独立 · 15 分钟</span><i>11 部在架</i></a>
+        <a class="cat" href="/#picks"><b>都市情感</b><span>多线叙事 · 倒序剪辑</span><i>18 部在架</i></a>
+        <a class="cat" href="/#picks"><b>县城纪实</b><span>横屏长片 · 时间切片</span><i>9 部在架</i></a>
+        <a class="cat" href="/#picks"><b>职业观察</b><span>跟拍一整天 · 少旁白</span><i>16 部在架</i></a>
+        <a class="cat" href="/#picks"><b>非遗手作</b><span>工艺流程 · 含失败记录</span><i>7 部在架</i></a>
+        <a class="cat" href="/#picks"><b>青年生活</b><span>轻纪实 · 12 分钟</span><i>21 部在架</i></a>
+        <a class="cat" href="/#join"><b>创作者投稿</b><span>签约 / 分账 / 选题征集</span><i>第 4 期开放</i></a>
+      </div>
+    </section>
+
+    <!-- 05 深度解析 -->
+    <section class="card article" id="deep">
+      <div class="sec-head"><h2>卡一与卡二到底差在哪：双厂牌的叙事差异与选择依据</h2></div>
+      <p class="sec-sub">从节奏、镜头语言、单集时长与观看状态四个维度对比两个厂牌的内容取向。</p>
+
+      <h3>一、时长结构决定观看状态</h3>
+      <p>卡一厂牌的叙事线几乎全部采用「短集数 + 短单集」的结构。悬疑短剧普遍 8 到 12 集、单集 6 到 9 分钟，一季完整看完约 80 分钟，接近一部长片的体量。这种结构的直接后果是节奏被压缩：没有铺垫性场景，第一分钟必须给出信息，第三集必须完成一次反转。科幻单元剧稍长，单集 15 分钟，但因为单集独立成篇，可以随时进入，不必记住前情。</p>
+      <p>卡二厂牌的纪实线则相反。县城纪实与职业观察多为 20 到 32 分钟的横屏长片，单集信息量以「完整事件」为单位，比如一次夜间急救、一次开窑、一趟渡口班次。这类内容不适合碎片时间，中途打断会丢失大量上下文。如果只有十分钟空闲，打开纪实长片通常只能得到片段印象，反而降低了观看体验。</p>
+
+      <h3>二、镜头语言与旁白的克制程度</h3>
+      <p>两个厂牌在叙事手段上的差别比题材差别更明显。卡二厂牌的纪实栏目极少使用旁白，情绪靠现场声与人物对话推进。「她的一百种职业」里，宠物殡葬师那一集几乎全由操作声、家属的低语和工坊的空调声构成，解说词只在开头出现两句。这种处理让信息更可信，但对观众的注意力要求更高——一旦走神，就会错过关键动作。</p>
+      <p>卡一厂牌则高度依赖剪辑与音效设计。悬疑短剧里，反转点通常配一次声音抽离，把环境声瞬间压低，只留心跳或呼吸；科幻单元剧用重复出现的音效作为「档案被调取」的提示音。这些是叙事工具，不是装饰。看懂这层设计，会明显提高对伏笔的敏感度。</p>
+
+      <h3>三、评判一部条目是否值得投入时间的四个维度</h3>
+      <ul>
+        <li><b>单集时长与当下状态是否匹配。</b>只有 10 分钟就选卡一的短剧集，有整块时间再打开纪实长片。</li>
+        <li><b>是否依赖前情。</b>科幻单元剧与职业观察都可单集进入；悬疑短剧与多线情感剧必须顺序看。</li>
+        <li><b>完播率反映的节奏质量。</b>分账规则调整后，完播率权重升至 40%，前 40 秒跳出率纳入考核，这个指标比评分更能反映「是否抓人」。</li>
+        <li><b>制作说明是否透明。</b>非遗手作线会公开失败窑记录与工艺参数，这类条目的可信度通常高于只展示成品的作品。</li>
+      </ul>
+
+      <h3>四、两类内容的比较：同题材不同做法</h3>
+      <p>以「职业」为例，卡一厂牌的做法是把职业作为叙事外壳，比如便利店店员、地铁乘客，职业身份服务于情节；卡二厂牌则把职业本身当作主体，跟拍一整天，不做戏剧化处理。前者提供情绪体验，后者提供认知增量。两者并不冲突，但在同一晚连续观看会互相削弱——刚看完高度剪辑的悬疑剧，再进入无旁白长片，容易觉得节奏过慢。</p>
+      <div class="quote">社区里被引用最多的一条判断标准是：如果关掉声音还能看懂，说明这部片子的信息主要靠画面和表演；如果必须听旁白才明白，那它更接近口播型内容。卡二厂牌的纪实线基本属于前者。</div>
+
+      <h3>五、系列化内容的追更成本</h3>
+      <p>系列化是双厂牌共用的运营方式，但成本不同。悬疑短剧的追更成本集中在记忆伏笔上，隔一周再看容易遗忘细节，建议在完结后整季连看；县城纪实按时间顺序推进，每集一个时段，错过一集不影响理解；手作学徒日记按学徒天数编号，跳看会丢失进度感。选择追更还是攒完再看，取决于该系列的叙事是否连续。</p>
+
+      <h3>六、把片单变成稳定观看习惯的做法</h3>
+      <p>实际操作上，比较有效的方式是按周为单位混排：工作日晚上看一到两集卡一短剧，保持节奏感；周末留出一个完整时段看一部卡二长片，保证信息吸收。每月回看一次热榜，把评分 9 分以上但尚未观看的条目补上。这样既能跟上更新，也不会因为连续观看同类型内容而产生疲劳。</p>
+    </section>
+
+    <!-- 06 观看路径 -->
+    <section class="card" id="guide">
+      <div class="sec-head"><h2>第一次接触的观看路径</h2></div>
+      <p class="sec-sub">四步建立判断力，从一部完整条目到能自己筛选。</p>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><div><b>先看一部完结的悬疑短剧</b><p>推荐《夜行便利店》，全 10 集、总长约 80 分钟。一次看完能建立对卡一厂牌节奏的基本预期：钩子在哪、反转在第几集、结尾如何回收。避免先看连载中的作品，否则难以判断整体结构。</p></div></div>
+        <div class="step"><span class="num">2</span><div><b>再挑一部 30 分钟左右的纪实长片</b><p>《远洋船医的 47 天》是较合适的入口，事件完整、信息密度高、不依赖前情。看完后对比第 1 步的体验，就能感受到两种节奏的差异，也更容易判断自己更常处于哪种观看状态。</p></div></div>
+        <div class="step"><span class="num">3</span><div><b>用分类入口缩小范围</b><p>确认偏好后，从 8 个分类里挑一到两个长期跟进，而不是全类别平铺。悬疑与都市情感可以并行，纪实与职业观察也可以并行，但跨大类同时追更容易断档。</p></div></div>
+        <div class="step"><span class="num">4</span><div><b>参考完播率与制作说明，而不是只看评分</b><p>评分反映满意度，完播率反映节奏质量。制作说明是否公开工艺参数、失败记录、拍摄周期，是判断纪实类条目可信度的直接依据。两项都看，筛选效率会明显提升。</p></div></div>
+      </div>
+    </section>
+
+    <!-- 07 FAQ -->
+    <section class="card faq" id="faq">
+      <div class="sec-head"><h2>常见问题</h2></div>
+
+      <details>
+        <summary>悬疑短剧一般多久更新一集？</summary>
+        <div class="ans">卡一厂牌的悬疑短剧通常采用每周更新两集的节奏，周更三、周更六各一集，全集 8 到 12 集，一季在 4 到 6 周内完结。少数作品会一次放出前三集用于建立口碑，之后恢复周更。完结后整季会打包成一个合集，方便连看。</div>
+      </details>
+
+      <details>
+        <summary>科幻单元剧和悬疑短剧有什么区别，只看一种可以吗？</summary>
+        <div class="ans">主要差别在结构：科幻单元剧单集独立成篇，每集 15 分钟，可以跳看、可以打乱顺序；悬疑短剧是连续叙事，每集 6 到 9 分钟但必须顺序观看，伏笔跨集回收。只看一种完全可以，两者服务不同的观看状态——碎片时间选单元剧，有连续注意力时选短剧。</div>
+      </details>
+
+      <details>
+        <summary>第一次接触卡二厂牌，从哪一部开始比较好？</summary>
+        <div class="ans">建议从《远洋船医的 47 天》开始。它是单片、32 分钟、事件完整、不依赖前情，能一次看清纪实线的镜头语言和叙事克制程度。如果觉得节奏偏慢，可以改看《手作学徒日记》，每集 12 分钟，信息密度更高，进入门槛更低。</div>
+      </details>
+
+      <details>
+        <summary>纪实类条目的评判标准通常是什么？</summary>
+        <div class="ans">社区里常用的三个维度是：事件是否完整、旁白是否克制、制作说明是否透明。事件完整指一集内能交代清楚起因与结果；旁白克制指情绪靠现场声和人物对话推进；制作说明透明指是否公开拍摄周期、工艺参数或失败记录。三项都满足的条目，可信度通常明显更高。</div>
+      </details>
+
+      <details>
+        <summary>创作者签约分几个方向，需要准备什么材料？</summary>
+        <div class="ans">目前分叙事与纪实两个方向，叙事方向下设悬疑、科幻、都市情感三类选题，纪实方向下设县城、职业、非遗、青年生活四类。投递需要一支 5 分钟以上样片、一份选题说明和可拍摄周期。第 4 期纪实方向开放 20 个名额，投递截止 12 月 8 日。</div>
+      </details>
+
+      <details>
+        <summary>短剧分账规则调整后，对观众有什么影响？</summary>
+        <div class="ans">完播率权重由 30% 提到 40%，前 40 秒跳出率纳入考核，12 月起执行。对观众的直接影响是：制作方会更重视开场 40 秒的信息密度和整集的节奏完整度，拖沓铺垫会减少。间接影响是完播率会成为比评分更灵敏的质量参考指标。</div>
+      </details>
+    </section>
+
+    <!-- 08 评论 -->
+    <section class="card" id="comments">
+      <div class="sec-head"><h2>社区评论</h2><span class="more">共 386 条讨论</span></div>
+      <div class="cmt-grid">
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b3122e">林</span><b>林间有雾</b><span>今天 10:12</span></div><p>夜行便利店第 10 集把店员身份揭开的那一刻确实成立，但我觉得第 6 集的提示已经很明显了，重看一遍发现前五集每个顾客都在说同一句话。</p><div class="likes">赞同 42 · 回复 7</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3f5b8a">陈</span><b>陈默不默</b><span>今天 09:48</span></div><p>县城十二时辰第二季比第一季好，霞浦那集的渡口拍得很克制，最后八分钟基本没剪，留着让人自己看。</p><div class="likes">赞同 66 · 回复 4</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a6413">周</span><b>周小满</b><span>昨天 22:31</span></div><p>龙泉青瓷那三集最值得看的是失败窑的记录，很多手作内容只拍成功，这一支愿意把裂釉和温度曲线一起放出来，信息量完全不一样。</p><div class="likes">赞同 88 · 回复 11</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4b505c">吴</span><b>吴遇安</b><span>昨天 21:05</span></div><p>回声档案六集里我个人最喜欢第四集「谎言」，音效设计用得最狠。不过第三集节奏偏慢，差点弃。</p><div class="likes">赞同 23 · 回复 6</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7d0f1e">苏</span><b>苏木青</b><span>昨天 19:40</span></div><p>红闸口第 4 集那个三分钟长镜头是真的，不是拼接，看了两遍确认镜头没有断点。这个在竖屏短剧里不常见。</p><div class="likes">赞同 54 · 回复 9</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2f6b52">何</span><b>何处是岸</b><span>昨天 17:22</span></div><p>远洋船医那集夜间急救的部分处理得比较专业，处置流程没有为了戏剧性省略步骤。作为从业者看着比较舒服。</p><div class="likes">赞同 97 · 回复 15</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#5c4a8a">郑</span><b>郑一苇</b><span>11 月 24 日</span></div><p>末班地铁的倒序剪辑有点炫技，看到第 7 集开始有点绕。但第 1 集和最后一集共用对白这个设计确实聪明。</p><div class="likes">赞同 31 · 回复 5</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#a5122b">许</span><b>许听澜</b><span>11 月 24 日</span></div><p>她的一百种职业第 4 集是我今年看过最好的职业观察，不煽情，也没有那种强行的上升结尾。</p><div class="likes">赞同 73 · 回复 8</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3a6b7d">冯</span><b>冯子夜</b><span>11 月 23 日</span></div><p>手作学徒日记的选题思路是对的，拍失败比拍成功有信息量。就是每集 12 分钟有点短，装帧那一集我觉得可以再长一点。</p><div class="likes">赞同 19 · 回复 3</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a4b3f">邓</span><b>邓知远</b><span>11 月 23 日</span></div><p>完播率权重上调之后确实能感觉到开场节奏变快了，最近几部第一分钟就进事件，不用再等铺垫。</p><div class="likes">赞同 45 · 回复 12</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4b6b3f">韩</span><b>韩雪落</b><span>11 月 22 日</span></div><p>想提一个中性意见：卡二的纪实长片质量差异有点大，职业观察这条线整体比县城纪实更稳，后者有几集明显是在赶拍摄周期。</p><div class="likes">赞同 38 · 回复 10</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7d3f6b">白</span><b>白鹭洲</b><span>11 月 22 日</span></div><p>科幻单元剧不再续订有点可惜，不过六集打包成合集之后确实更好推了，我给三个朋友推过，都能一次看完。</p><div class="likes">赞同 27 · 回复 4</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3f5b8a">罗</span><b>罗时予</b><span>11 月 21 日</span></div><p>签约第 4 期新增 20 个纪实名额，这个方向明显在扩。不过样片要求 5 分钟以上，门槛其实不低。</p><div class="likes">赞同 16 · 回复 6</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b3122e">叶</span><b>叶知秋</b><span>11 月 21 日</span></div><p>城市夜行系列第二批场景公布之后比较期待 24 小时洗衣房，这个场景的空间感比便利店更适合做长镜头。</p><div class="likes">赞同 34 · 回复 5</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a6413">蒋</span><b>蒋闻笛</b><span>11 月 20 日</span></div><p>评分 9 分以上的几部我基本都看了，唯一觉得偏高的是一部都市情感，节奏没问题但结尾收得太急，第 12 集信息塞太满。</p><div class="likes">赞同 22 · 回复 8</div></div>
+
+        <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2f6b52">顾</span><b>顾长夜</b><span>11 月 20 日</span></div><p>建议新观众真的按观看路径那个顺序来，我先看的纪实长片再看悬疑短剧，前三天一直觉得短剧太快，节奏没对上。</p><div class="likes">赞同 41 · 回复 3</div></div>
+
+      </div>
+    </section>
+
+    <!-- 09 相关资讯 -->
+    <section class="card" id="news">
+      <div class="sec-head"><h2>相关资讯</h2></div>
+      <ul class="news">
+        <li>
+          <div class="d">2026-11-25</div>
+          <div><b><a href="/#feed">县城十二时辰第二季更新至第 5 集，霞浦渡口成讨论焦点</a></b><p>本集记录一个即将搬迁的渡口，社区讨论集中在最后八分钟的临别对话是否应该保留完整长度。</p></div>
+        </li>
+        <li>
+          <div class="d">2026-11-22</div>
+          <div><b><a href="/#join">卡二厂牌公布 2027 年春季纪实选题方向</a></b><p>海岛小学、铁路养护、夜间菜市、山区邮路四个方向面向签约创作者征集，每方向计划产出两到三集。</p></div>
+        </li>
+        <li>
+          <div class="d">2026-11-18</div>
+          <div><b><a href="/#picks">手作学徒日记装帧工坊一集上线，全程未用电动工具</a></b><p>学徒在第三十天完成第一本线装书，片中保留了三次返工过程，制作说明同步公开了纸张与线材参数。</p></div>
+        </li>
+        <li>
+          <div class="d">2026-11-15</div>
+          <div><b><a href="/#faq">短剧分账规则调整：完播率权重上调至 40%</a></b><p>前 40 秒跳出率纳入考核，12 月起执行。制作方普遍预计开场信息密度会进一步提高。</p></div>
+        </li>
+        <li>
+          <div class="d">2026-11-12</div>
+          <div><b><a href="/#picks">回声档案六集完结，制作方表示暂不续订</a></b><p>单元剧形态收官，六集已打包为可连续观看的合集，音效设计成为社区讨论的主要话题。</p></div>
+        </li>
+        <li>
+          <div class="d">2026-11-03</div>
+          <div><b><a href="/#picks">「城市夜行」系列公布第二批场景</a></b><p>新增 24 小时洗衣房、通宵自习室、批发市场凌晨档，预计 12 月中旬陆续上线。</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="card" id="related">
+      <div class="sec-head"><h2>延伸方向</h2><span class="more">从已有条目往外看</span></div>
+      <p class="sec-sub">与当前片单互补的内容方向，适合在看完主推条目后继续。</p>
+      <div class="rel-tags">
+        <a href="/#cats">竖屏短剧的镜头调度</a>
+        <a href="/#cats">无旁白纪实的剪辑逻辑</a>
+        <a href="/#cats">非遗工艺全流程记录</a>
+        <a href="/#cats">职业观察的跟拍伦理</a>
+        <a href="/#cats">单元剧与连续剧结构比较</a>
+        <a href="/#cats">县城题材的拍摄周期管理</a>
+        <a href="/#cats">短剧开场 40 秒设计</a>
+        <a href="/#cats">创作者分账与完播率</a>
+      </div>
+    </section>
+
+    <!-- 11 榜单 -->
+    <section class="card" id="rank">
+      <div class="sec-head"><h2>本月热度榜单</h2><span class="more">截至 11 月 25 日</span></div>
+      <ul class="rank">
+        <li><span class="no">1</span><span><b>龙泉青瓷：一次开窑</b><small>非遗手作 · 全 3 集</small></span><span class="score">9.4</span></li>
+        <li><span class="no">2</span><span><b>县城十二时辰 第二季</b><small>县城纪实 · 更新至第 5 集</small></span><span class="score">9.3</span></li>
+        <li><span class="no">3</span><span><b>远洋船医的 47 天</b><small>职业观察 · 单片 32 分钟</small></span><span class="score">9.2</span></li>
+        <li><span class="no">4</span><span><b>夜行便利店</b><small>悬疑短剧 · 全 10 集</small></span><span class="score">9.1</span></li>
+        <li><span class="no">5</span><span><b>她的一百种职业</b><small>人物专栏 · 更新至第 4 集</small></span><span class="score">9.0</span></li>
+        <li><span class="no">6</span><span><b>红闸口</b><small>悬疑短剧 · 更新至第 6 集</small></span><span class="score">8.9</span></li>
+        <li><span class="no">7</span><span><b>回声档案</b><small>科幻单元 · 全 6 集</small></span><span class="score">8.8</span></li>
+        <li><span class="no">8</span><span><b>手作学徒日记</b><small>系列短片 · 更新至第 7 集</small></span><span class="score">8.7</span></li>
+      </ul>
+    </section>
+
+    <!-- 12 创作者通道 -->
+    <section class="card" id="join">
+      <div class="sec-head"><h2>创作者通道</h2><span class="more">第 4 期开放中</span></div>
+      <div class="body-text">
+        <p>精品传媒卡一卡二传媒的签约分为叙事与纪实两个方向。叙事方向接收悬疑、科幻、都市情感三类选题，要求单集 6 到 15 分钟、具备可回收的结构；纪实方向接收县城、职业、非遗、青年生活四类，要求单集 20 分钟以上、以现场声与人物对话推进，旁白控制在开篇两句以内。</p>
+        <p>本期纪实方向开放 20 个名额，投递截止 2026 年 12 月 8 日。材料包括一支 5 分钟以上样片、一份不超过 800 字的选题说明、以及可执行的拍摄周期。样片不要求成片级调色，但需要体现对现场声的处理能力。审核周期为投递后 15 个工作日内答复。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右：辅助栏 -->
+  <aside>
+    <div class="side-card">
+      <h2>在架热榜</h2>
+      <ul class="hot-list">
+        <li><span class="idx">1</span><span class="h"><b><a href="/#rank">龙泉青瓷：一次开窑</a></b><span>9.4 分 · 3 集完结</span></span></li>
+        <li><span class="idx">2</span><span class="h"><b><a href="/#rank">县城十二时辰 第二季</a></b><span>9.3 分 · 更新 5 集</span></span></li>
+        <li><span class="idx">3</span><span class="h"><b><a href="/#rank">远洋船医的 47 天</a></b><span>9.2 分 · 单片</span></span></li>
+        <li><span class="idx">4</span><span class="h"><b><a href="/#rank">夜行便利店</a></b><span>9.1 分 · 全 10 集</span></span></li>
+        <li><span class="idx">5</span><span class="h"><b><a href="/#rank">她的一百种职业</a></b><span>9.0 分 · 更新 4 集</span></span></li>
+        <li><span class="idx">6</span><span class="h"><b><a href="/#rank">红闸口</a></b><span>8.9 分 · 更新 6 集</span></span></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h2>近期时间线</h2>
+      <ul class="timeline">
+        <li><b>夜行便利店 完结</b><span>今天 08:45</span></li>
+        <li><b>县城十二时辰 第 5 集</b><span>今天 09:20</span></li>
+        <li><b>签约第 4 期开放</b><span>昨天 21:10</span></li>
+        <li><b>红闸口 第 6 集</b><span>昨天 18:30</span></li>
+        <li><b>开窑 第 3 集</b><span>11 月 23 日</span></li>
+        <li><b>春季纪实选题公布</b><span>11 月 22 日</span></li>
+      </ul>
+    </div>
+
+    <div class="side-card">
+      <h2>创作者说</h2>
+      <div class="creator-quote">
+        「无旁白不是不用解释，是把解释放到人物的动作里。拍渡口那集，船工怎么系缆绳、怎么收钱、怎么道别，这些细节本身就是解说。」
+        <b>卡二厂牌 · 纪实导演</b>
+        <i>县城十二时辰 第二季</i>
+      </div>
+    </div>
+
+    <div class="side-card">
+      <h2>观看提示</h2>
+      <p class="side-note"><b>悬疑短剧</b>建议整季连看，伏笔跨集回收；<b>科幻单元剧</b>可跳看、可打乱顺序；<b>纪实长片</b>需要连续 20 分钟以上的注意力，中途打断容易丢失上下文。完播率是比评分更灵敏的节奏参考。</p>
+    </div>
+  </aside>
+
+</div>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <strong>精品传媒卡一卡二传媒</strong>
+        <p>双厂牌短视频内容机构，卡一厂牌做叙事短剧与科幻单元，卡二厂牌做县城纪实、职业观察与非遗手作。累计在架内容 1260 条，签约创作者 214 位。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容</h3>
+        <a href="/#picks">精品片单</a>
+        <a href="/#cats">分类入口</a>
+        <a href="/#rank">热度榜单</a>
+        <a href="/#feed">更新动态</a>
+      </div>
+      <div class="foot-col">
+        <h3>了解</h3>
+        <a href="/#overview">厂牌概览</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观看路径</a>
+        <a href="/#news">相关资讯</a>
+      </div>
+      <div class="foot-col">
+        <h3>参与</h3>
+        <a href="/#join">创作者签约</a>
+        <a href="/#comments">社区评论</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#related">延伸方向</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 精品传媒卡一卡二传媒 · 页面内容为示例条目，评分与热度为运营展示数据</span>
+      <span>内容更新以页面展示为准 · 最后整理于 2026-11-25</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('site-search');
+  if(!input) return;
+
+  var main = document.querySelector('main');
+  var empty = document.createElement('p');
+  empty.className = 'search-empty';
+  empty.textContent = '没有找到匹配的条目，试试「悬疑」「纪实」「青瓷」或具体片名。';
+  input.parentNode.appendChild(empty);
+
+  var units = Array.prototype.slice.call(
+    main.querySelectorAll('.pick, .feed li, .cat, .faq details, .news li, .rank li, .cmt')
+  );
+  units.forEach(function(el){
+    el.dataset.searchText = el.textContent.replace(/\s+/g,' ').trim().toLowerCase();
+  });
+
+  function reset(){
+    units.forEach(function(el){ el.style.display = ''; });
+    empty.style.display = 'none';
+  }
+
+  input.addEventListener('input', function(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){ reset(); return; }
+    var hit = 0;
+    units.forEach(function(el){
+      var ok = el.dataset.searchText.indexOf(q) !== -1;
+      el.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    empty.style.display = hit ? 'none' : 'block';
+  });
+
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ input.value = ''; reset(); }
+  });
+})();
+</script>
+
+</body>
+  </html>
